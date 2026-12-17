@@ -17,6 +17,24 @@ Sistema web full-stack para abertura pública de chamados técnicos, controle pa
 
 ---
 
+## 🌐 Demonstração Online (Deploy em Nuvem)
+
+- **Aplicação Web (Frontend - Vercel):** [Acessar Mini-GLPI](https://mini-glpi.vercel.app/)
+- **API REST (Backend - Render):** [Render](https://dashboard.render.com/web/srv-dbtp8v8n74is73ef3h0g)
+
+### 🔑 Credenciais para Teste da Área Técnica
+Para testar o acesso autenticado ao **Painel Kanban** e o encerramento de chamados com laudo técnico, utilize o usuário pré-cadastrado pelo *seed* inicial:
+
+- **E-mail / Usuário:** `joao.silva@vilaolimpica.org.br`
+- **Senha:** `VilaOlimpica@2026`
+- **Tags de Patrimônio disponíveis para abrir chamados:** `VILA-REC-02`, `VILA-ADM-05`
+
+## 📸 Capturas de Tela
+
+| Portal Público (Abertura de Chamado) | Painel Operacional (Kanban) |
+| :---: | :---: |
+| ![Abertura de Chamado](docs/screenshots/imagem-1.png) | ![Painel Kanban](docs/screenshots/imagem-2.png) |
+
 ## 🏗️ Arquitetura e Tecnologias
 
 O projeto está estruturado em monorepo dividido entre backend RESTful e frontend SPA:
